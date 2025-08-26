@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Energia</title>
+  <link rel="stylesheet" href="editperfil.css">
+</head>
+<body>
+  
+
+   <div class="container">
+
+  <!-- PERFIL -->
+  <div class="card-perfil">
+    <img src="" alt="Avatar">
+    <div>
+      <h2>PERFIL</h2>
+      <p>Recife, PE</p>
+      <div class="verificado">Conta verificada</div>
+      <p>Membro desde: 01/2023</p>
+    </div>
+  </div>
+
+  <!-- LOCAIS -->
+  <div class="card">
+    <h3>Minhas Localizações</h3>
+
+    <div class="local">
+      <div>
+        <strong>Casa</strong><br>
+        <small>Boa Viagem, Recife</small>
+      </div>
+      <div class="status on">⚡ Com energia</div>
+    </div>
+
+    <div class="local">
+      <div>
+        <strong>Trabalho</strong><br>
+        <small>Boa Vista, Recife</small>
+      </div>
+      <div class="status off">⚡ Sem energia</div>
+    </div>
+  </div>
+
+  <!-- ESTATÍSTICAS -->
+  <div class="card">
+    <h3>Minhas Estatísticas</h3>
+    <div class="stats">
+      <div class="stat-box">
+        <span>Tempo sem energia</span>
+        <h4>14h30min</h4>
+      </div>
+      <div class="stat-box">
+        <span>Quedas registradas</span>
+        <h4>5</h4>
+      </div>
+      <div class="stat-box">
+        <span>Tempo médio</span>
+        <h4>2h54min</h4>
+      </div>
+      <div class="stat-box">
+        <span>Local mais afetado</span>
+        <h4>Boa Viagem</h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- HISTÓRICO -->
+  <div class="card">
+    <h3>Histórico Recente</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Local</th>
+          <th>Data</th>
+          <th>Duração</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Casa</td>
+          <td>10/08/2023 14:30</td>
+          <td>2h15min</td>
+          <td><span class="status-badge ok">Resolvido</span></td>
+        </tr>
+        <tr>
+          <td>Trabalho</td>
+          <td>08/08/2023 09:45</td>
+          <td>4h30min</td>
+          <td><span class="status-badge ok">Resolvido</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+  <script src="editperfil.js"></script>
+</body>
+</html>
